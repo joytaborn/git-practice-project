@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Git Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Welcome to My First Git Project</h1>
+    <p>I am learning Git and GitHub.</p>
+    <p>I hope to learn core programming fundamentals.</p>
+    </body>
+</html>

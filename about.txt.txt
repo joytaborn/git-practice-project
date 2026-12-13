@@ -1,0 +1,4 @@
+My name is Joy Taborn
+I am learning how to use Git for version control
+and GitHub for hosting and sharing my projects.
+I like what I'm learning in Git and GitHub its cool.
