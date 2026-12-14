@@ -9,5 +9,7 @@
     <h1>Welcome to My First Git Project</h1>
     <p>I am learning Git and GitHub.</p>
     <p>I hope to learn core programming fundamentals.</p>
+    <h2>My Git Learning Journey</h2>
+    <p>I can now track changes using Git!</p>
     </body>
 </html>
