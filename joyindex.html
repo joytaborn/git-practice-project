@@ -2,14 +2,82 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Git Practice</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The personal profile of Joy Taborn, learning programming fundamentals, Git, and GitHub.">
+    <title>Joy Taborn | Personal Profile</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Welcome to My First Git Project</h1>
-    <p>I am learning Git and GitHub.</p>
-    <p>I hope to learn core programming fundamentals.</p>
-    <h2>My Git Learning Journey</h2>
-    <p>I can now track changes using Git!</p>
-    </body>
+    <header class="site-header">
+        <a class="wordmark" href="#home" aria-label="Joy Taborn, home">JT<span>.</span></a>
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#learning">What I'm learning</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> A little about me</p>
+                <h1 id="hero-title">Hi, I’m <span>Joy Taborn.</span></h1>
+                <p class="hero-intro">I’m building a strong foundation in programming, one step and one project at a time.</p>
+                <a class="button" href="#about">Get to know me <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="monogram">J<span>T</span></div>
+                <span class="spark spark-one">✳</span>
+                <span class="spark spark-two">✳</span>
+                <span class="art-caption">curious &amp; learning</span>
+            </div>
+            <a class="scroll-link" href="#about"><span aria-hidden="true"></span> Scroll to explore</a>
+        </section>
+
+        <section class="about section-wrap" id="about" aria-labelledby="about-title">
+            <div class="section-label">
+                <span>01</span>
+                <p>THE PERSON BEHIND THE SCREEN</p>
+            </div>
+            <div class="about-content">
+                <h2 id="about-title">Learning how things work, then making them work better.</h2>
+                <p>I’m Joy, and I’m learning the building blocks of programming. Right now, I’m getting comfortable with Git for version control and GitHub for sharing projects. Every new concept is a chance to practice, improve, and keep moving forward.</p>
+            </div>
+        </section>
+
+        <section class="learning section-wrap" id="learning" aria-labelledby="learning-title">
+            <div class="section-label">
+                <span>02</span>
+                <p>THE JOURNEY SO FAR</p>
+            </div>
+            <div class="learning-content">
+                <h2 id="learning-title">Small steps. Solid foundations.</h2>
+                <div class="learning-cards">
+                    <article class="learning-card">
+                        <span class="card-number">01</span>
+                        <h3>Programming fundamentals</h3>
+                        <p>Exploring the core concepts that make software work.</p>
+                    </article>
+                    <article class="learning-card">
+                        <span class="card-number">02</span>
+                        <h3>Version control</h3>
+                        <p>Using Git to track changes and make progress easier to follow.</p>
+                    </article>
+                    <article class="learning-card">
+                        <span class="card-number">03</span>
+                        <h3>Sharing with GitHub</h3>
+                        <p>Learning to share projects and document the journey along the way.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="wordmark" href="#home" aria-label="Back to top">JT<span>.</span></a>
+        <p>Made with curiosity by Joy Taborn.</p>
+        <a class="back-to-top" href="#home">Back to top &uarr;</a>
+    </footer>
+</body>
 </html>
